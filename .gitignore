@@ -1,0 +1,30 @@
+
+# Configurações locais
+.env
+.env.*
+!.env.example
+
+# Backups do banco de dados
+/backups/
+Backups StockPro/
+*_backup.sql
+backup_*.sql
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Arquivos do Windows e macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Arquivos de configuração locais
+config/local.php
+
+# Arquivos de dependências instaladas
+/vendor/
+/node_modules/
+
+# Arquivos de configuração de editores
+.vscode/
